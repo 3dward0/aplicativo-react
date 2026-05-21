@@ -1,0 +1,23 @@
+{
+  "name": "aplicativo-react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3dward0/aplicativo-react.git"
+  },
+  "author": "Eduardo",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/3dward0/aplicativo-react/issues"
+  },
+  "homepage": "https://github.com/3dward0/aplicativo-react#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "jquery": "^4.0.0"
+  }
+}
